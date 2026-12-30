@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/tv",
+      "destination": "https://jeemtv-web.65.109.139.236.sslip.io/tv"
+    },
+    {
+      "source": "/tv/:path*",
+      "destination": "https://jeemtv-web.65.109.139.236.sslip.io/tv/:path*"
+    }
+  ]
+}
