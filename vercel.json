@@ -3,6 +3,14 @@
   "buildCommand": "npm run build",
   "routes": [
     {
+      "src": "/tv",
+      "dest": "https://jeemtv-web.65.109.139.236.sslip.io/tv"
+    },
+    {
+      "src": "/tv/(.*)",
+      "dest": "https://jeemtv-web.65.109.139.236.sslip.io/tv/$1"
+    },
+    {
       "src": "/api/list-files",
       "dest": "/api/list-files.js"
     },
